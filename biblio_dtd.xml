@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE biblio SYSTEM "biblio.dtd">
+<biblio>
+  <etudiant code="E1" nom="Ait Brahim" prenom="Rachid" age="23">
+    <livre id="534" titre="Java" datePret="2006-11-12" rendu="oui"/>
+    <livre id="634" titre="XML" datePret="2006-11-13" rendu="non"/>
+  </etudiant>
+  <etudiant code="E2" nom="El Idrissi" prenom="Salma" age="22">
+    <livre id="33" titre="E-Commerce" datePret="2006-01-12" rendu="non"/>
+    <livre id="45" titre=".NET" datePret="2006-02-10" rendu="oui"/>
+    <livre id="67" titre="Python" datePret="2006-03-15" rendu="non"/>
+  </etudiant>
+  <etudiant code="E3" nom="Benali" prenom="Youssef" age="21">
+    <livre id="101" titre="Base de Données" datePret="2006-04-05" rendu="oui"/>
+  </etudiant>
+</biblio>
