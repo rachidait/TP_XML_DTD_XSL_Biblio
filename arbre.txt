@@ -1,0 +1,3 @@
+biblio
+└── etudiant [code, nom, prenom, age] +
+    └── livre [id, titre, datePret, rendu] +
