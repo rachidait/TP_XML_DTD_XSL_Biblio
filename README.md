@@ -1,5 +1,3 @@
-# TP_XML_DTD_XSL_Biblio
-
 
 # TP_XML_DTD_XSL_Biblio
 
@@ -19,15 +17,7 @@ Projet réalisé dans le cadre du module XML / DTD / XSD / XSL. L'objectif est d
 
 ## 📸 Screenshot 1 : Résultat HTML après Transformation XSL
 
-![Résultat HTML](screenshots/biblio-html.png)
-
-## 📸 Screenshot 2 : Validation DTD
-
-![Validation DTD](screenshots/validation-dtd.png)
-
-## 📸 Screenshot 3 : Validation XSD
-
-![Validation XSD](screenshots/validation-xsd.png)
+<img width="473" height="589" alt="image" src="https://github.com/user-attachments/assets/d4a5105c-2b02-4bad-ad30-8ad1d9e843bc" />
 
 ## 👨‍🎓 Données utilisées
 
